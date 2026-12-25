@@ -1,0 +1,27 @@
+name: Update contributions
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: contributions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/scripts/update_contributions.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "Lingz99"
+          git config user.email "115941001+Aeriss99@users.noreply.github.com"
+          git commit -m "Add newly merged contributions" README.md
+          git push
