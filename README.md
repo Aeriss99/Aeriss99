@@ -29,6 +29,7 @@
 <p align="center"><sub>
 Sometimes I fix small bugs in open source too:
 <!-- contributions:start -->
+<a href="https://github.com/pygments/pygments/commits?author=Aeriss99">pygments</a> ·
 <a href="https://github.com/PrismJS/prism/commits?author=Aeriss99">Prism</a> ·
 <a href="https://github.com/gomarkdown/markdown/commits?author=Aeriss99">gomarkdown</a> ·
 <a href="https://github.com/alecthomas/chroma/commits?author=Aeriss99">chroma</a>
