@@ -4,9 +4,9 @@ Web and Android developer from Jakarta, Indonesia. I build free tools for Indone
 
 ## Open source contributions
 
-- **[chroma](https://github.com/alecthomas/chroma)** · [Pull request #1810](https://github.com/alecthomas/chroma/pull/1810) ![Status](https://img.shields.io/github/pulls/detail/state/alecthomas/chroma/1810?label=)<br>
+- **[chroma](https://github.com/alecthomas/chroma)** · [Pull request #1810](https://github.com/alecthomas/chroma/pull/1810) ![merged](https://img.shields.io/badge/merged-8250df)<br>
   Fixed how this Go syntax highlighter reads escaped characters in Typst markup.
-- **[gomarkdown](https://github.com/gomarkdown/markdown)** · [Pull request #446](https://github.com/gomarkdown/markdown/pull/446) ![Status](https://img.shields.io/github/pulls/detail/state/gomarkdown/markdown/446?label=)<br>
+- **[gomarkdown](https://github.com/gomarkdown/markdown)** · [Pull request #446](https://github.com/gomarkdown/markdown/pull/446) ![merged](https://img.shields.io/badge/merged-8250df)<br>
   Fixed how this Go Markdown parser reads indented lines after a list inside a quote.
 
 [All my merged pull requests](https://github.com/search?q=author%3AAeriss99+-user%3AAeriss99+type%3Apr+is%3Amerged&type=pullrequests)
