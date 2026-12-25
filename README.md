@@ -4,6 +4,8 @@ Web and Android developer from Jakarta, Indonesia. I build free tools for Indone
 
 ## Open source contributions
 
+- **[Prism](https://github.com/PrismJS/prism)** · [Pull request #4304](https://github.com/PrismJS/prism/pull/4304) ![merged](https://img.shields.io/badge/merged-8250df)<br>
+  Fixed how this JavaScript syntax highlighter reads Zig numbers with digit separators.
 - **[chroma](https://github.com/alecthomas/chroma)** · [Pull request #1810](https://github.com/alecthomas/chroma/pull/1810) ![merged](https://img.shields.io/badge/merged-8250df)<br>
   Fixed how this Go syntax highlighter reads escaped characters in Typst markup.
 - **[gomarkdown](https://github.com/gomarkdown/markdown)** · [Pull request #446](https://github.com/gomarkdown/markdown/pull/446) ![merged](https://img.shields.io/badge/merged-8250df)<br>
