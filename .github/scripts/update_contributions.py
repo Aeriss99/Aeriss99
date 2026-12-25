@@ -1,22 +1,23 @@
-"""Add newly merged pull requests to the contribution list in README.md.
+"""Keep the line of open source projects in README.md up to date.
 
-Lines that are already there are never changed, so descriptions can be edited by hand.
+It names the projects that merged a pull request, newest first.
 """
 import json
 import os
-import re
 import urllib.parse
 import urllib.request
 
 USER = "Aeriss99"
 START = "<!-- contributions:start -->\n"
 END = "<!-- contributions:end -->"
-BADGE = "![merged](https://img.shields.io/badge/merged-8250df)"
+LIMIT = 6
+# Names that read better than the repository name.
+NAMES = {"PrismJS/prism": "Prism", "gomarkdown/markdown": "gomarkdown"}
 
 
 def merged_pull_requests():
     query = f"type:pr is:merged is:public author:{USER} -user:{USER}"
-    params = urllib.parse.urlencode({"q": query, "sort": "created", "order": "asc", "per_page": 100})
+    params = urllib.parse.urlencode({"q": query, "sort": "created", "order": "desc", "per_page": 100})
     request = urllib.request.Request(
         f"https://api.github.com/search/issues?{params}",
         headers={"Accept": "application/vnd.github+json", "User-Agent": USER},
@@ -30,29 +31,28 @@ def merged_pull_requests():
     return result["items"]
 
 
-def entry(item):
-    repo_url = item["html_url"].split("/pull/")[0]
-    name = repo_url.rsplit("/", 1)[1]
-    title = re.sub(r"([\\`*_\[\]<>&#|~])", r"\\\1", " ".join(item["title"].split()))
-    return (
-        f"- **[{name}]({repo_url})** · [Pull request #{item['number']}]({item['html_url']}) {BADGE}<br>\n"
-        f"  {title}\n"
+def project_line(items):
+    newest_first = sorted(items, key=lambda item: item["pull_request"]["merged_at"], reverse=True)
+    repos = list(dict.fromkeys(item["repository_url"].split("/repos/")[1] for item in newest_first))
+    return " ·\n".join(
+        f'<a href="https://github.com/{repo}/commits?author={USER}">{NAMES.get(repo, repo.split("/")[1])}</a>'
+        for repo in repos[:LIMIT]
     )
 
 
 def update(readme, items):
     before, rest = readme.split(START)
-    listed, after = rest.split(END)
-    for item in items:
-        if f"({item['html_url']})" not in listed:
-            listed = entry(item) + listed
-    return before + START + listed + END + after
+    after = rest.split(END)[1]
+    return before + START + project_line(items) + "\n" + END + after
 
 
 if __name__ == "__main__":
     with open("README.md", encoding="utf-8") as file:
         current = file.read()
-    updated = update(current, merged_pull_requests())
+    items = merged_pull_requests()
+    if not items:
+        raise SystemExit("No merged pull requests found, leaving README.md as it is")
+    updated = update(current, items)
     if updated != current:
         with open("README.md", "w", encoding="utf-8") as file:
             file.write(updated)
