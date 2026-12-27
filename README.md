@@ -29,11 +29,11 @@
 <p align="center"><sub>
 Sometimes I fix small bugs in open source too:
 <!-- contributions:start -->
+<a href="https://github.com/librefang/librefang/commits?author=Aeriss99">librefang</a> ·
 <a href="https://github.com/crosspoint-reader/crosspoint-sync/commits?author=Aeriss99">crosspoint-sync</a> ·
 <a href="https://github.com/vshulcz/deja-vu/commits?author=Aeriss99">deja-vu</a> ·
 <a href="https://github.com/raymondchins/Bridgeplay/commits?author=Aeriss99">Bridgeplay</a> ·
 <a href="https://github.com/t8y2/motty/commits?author=Aeriss99">motty</a> ·
-<a href="https://github.com/pygments/pygments/commits?author=Aeriss99">pygments</a> ·
-<a href="https://github.com/PrismJS/prism/commits?author=Aeriss99">Prism</a>
+<a href="https://github.com/pygments/pygments/commits?author=Aeriss99">pygments</a>
 <!-- contributions:end -->
 </sub></p>
