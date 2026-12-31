@@ -29,11 +29,11 @@
 <p align="center"><sub>
 Sometimes I fix small bugs in open source too:
 <!-- contributions:start -->
-<a href="https://github.com/conda-forge/staged-recipes/commits?author=Aeriss99">staged-recipes</a> ·
-<a href="https://github.com/ZUGFeRD/mustangproject/commits?author=Aeriss99">mustangproject</a> ·
+<a href="https://github.com/webpro-nl/knip/commits?author=Aeriss99">knip</a> ·
 <a href="https://github.com/appium/appium-inspector/commits?author=Aeriss99">appium-inspector</a> ·
-<a href="https://github.com/opensourcepos/opensourcepos/commits?author=Aeriss99">opensourcepos</a> ·
-<a href="https://github.com/crmne/takt/commits?author=Aeriss99">takt</a> ·
-<a href="https://github.com/adhikasp/mcp-client-cli/commits?author=Aeriss99">mcp-client-cli</a>
+<a href="https://github.com/quarkiverse/quarkus-roq/commits?author=Aeriss99">quarkus-roq</a> ·
+<a href="https://github.com/dadaloop82/EverShelf/commits?author=Aeriss99">EverShelf</a> ·
+<a href="https://github.com/conda-forge/staged-recipes/commits?author=Aeriss99">staged-recipes</a> ·
+<a href="https://github.com/ZUGFeRD/mustangproject/commits?author=Aeriss99">mustangproject</a>
 <!-- contributions:end -->
 </sub></p>
